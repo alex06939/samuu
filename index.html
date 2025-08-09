@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Soy Samuel - Roblox</title>
+    <style>
+        body {
+            margin: 0;
+            font-family: 'Comic Sans MS', cursive, sans-serif;
+            background: linear-gradient(#3a3, #555);
+            color: white;
+        }
+        header {
+            background: rgba(0, 0, 0, 0.8);
+            padding: 20px;
+            text-align: center;
+        }
+        nav ul {
+            list-style: none;
+            margin: 0;
+            padding: 0;
+            display: flex;
+            justify-content: center;
+            gap: 20px;
+        }
+        nav a {
+            color: white;
+            text-decoration: none;
+            font-weight: bold;
+        }
+        nav a:hover {
+            text-decoration: underline;
+        }
+        section {
+            padding: 20px;
+            text-align: center;
+        }
+        .gallery {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 15px;
+        }
+        .gallery a img {
+            width: 250px;
+            border-radius: 15px;
+            box-shadow: 0 0 15px rgba(0,0,0,0.6);
+            transition: transform 0.3s ease;
+        }
+        .gallery a img:hover {
+            transform: scale(1.05);
+        }
+        form {
+            max-width: 400px;
+            margin: auto;
+            background: rgba(0,0,0,0.6);
+            padding: 20px;
+            border-radius: 10px;
+        }
+        form input {
+            width: 100%;
+            padding: 10px;
+            margin: 5px 0;
+            border: none;
+            border-radius: 5px;
+        }
+        form button {
+            background: #0f0;
+            color: #000;
+            border: none;
+            padding: 10px;
+            border-radius: 5px;
+            cursor: pointer;
+            font-weight: bold;
+        }
+        form button:hover {
+            background: #8f8;
+        }
+        #thankYouMessage {
+            display: none;
+            margin-top: 20px;
+            font-size: 1.5em;
+            font-weight: bold;
+            color: #0f0;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>Soy Samuel</h1>
+        <nav>
+            <ul>
+                <li><a href="#juegos">Juegos</a></li>
+                <li><a href="#contacto">Contacto</a></li>
+                <li><a href="#quienes">Quiénes Somos</a></li>
+                <li><a href="#inscripcion">Inscripción</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <section id="juegos">
+        <h2>Galería de Juegos Roblox</h2>
+        <div class="gallery">
+            <a href="https://www.roblox.com/games" target="_blank"><img src="https://tr.rbxcdn.com/f3c7d097f363b29a2a6cbd6e4af8d84f/768/432/Image/Png" alt="Roblox Imagen 1"></a>
+            <a href="https://www.roblox.com/games" target="_blank"><img src="https://tr.rbxcdn.com/9a732a6af0a2c3f74a8bb94d93e6b2f6/768/432/Image/Png" alt="Roblox Imagen 2"></a>
+            <a href="https://www.roblox.com/games" target="_blank"><img src="https://tr.rbxcdn.com/1ff1f4a0fdd2074b57e9f851a38b63f7/768/432/Image/Png" alt="Roblox Imagen 3"></a>
+            <a href="https://www.roblox.com/games" target="_blank"><img src="https://tr.rbxcdn.com/982f19c3d7a30b12e4a8c07e1a1e34e3/768/432/Image/Png" alt="Roblox Imagen 4"></a>
+            <a href="https://www.roblox.com/games" target="_blank"><img src="https://tr.rbxcdn.com/6d5c6a0c0c94df07f5ec05f4a8f93e11/768/432/Image/Png" alt="Roblox Imagen 5"></a>
+        </div>
+    </section>
+
+    <section id="contacto">
+        <h2>Contacto</h2>
+        <p>Puedes contactarnos en <a href="mailto:samuel@roblox.com">samuel@roblox.com</a></p>
+    </section>
+
+    <section id="quienes">
+        <h2>Quiénes Somos</h2>
+        <p>Somos un equipo apasionado por Roblox, liderado por Samuel, que busca divertir y crear aventuras para todos los niños y niñas.</p>
+    </section>
+
+    <section id="inscripcion">
+        <h2>Inscripción a mi Equipo</h2>
+        <form id="inscripcionForm">
+            <input type="text" placeholder="Nombre" required>
+            <input type="text" placeholder="Apellido" required>
+            <input type="tel" placeholder="Teléfono" required>
+            <input type="text" placeholder="Dirección" required>
+            <button type="submit">Enviar</button>
+        </form>
+        <div id="thankYouMessage">¡Gracias soldado, bienvenido a las líneas!!!!!</div>
+    </section>
+
+    <script>
+        const form = document.getElementById('inscripcionForm');
+        const thankYouMessage = document.getElementById('thankYouMessage');
+
+        form.addEventListener('submit', function(event) {
+            event.preventDefault(); // Evitar que el formulario se envíe y recargue la página
+            thankYouMessage.style.display = 'block'; // Mostrar mensaje de agradecimiento
+            form.reset(); // Limpiar formulario
+        });
+    </script>
+</body>
+</html>
